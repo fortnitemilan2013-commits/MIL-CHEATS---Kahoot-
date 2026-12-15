@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111116">
+  <meta name="description" content="MIL CHEATS - Kahoot Quiz Lookup">
+  <title>MIL CHEATS - Kahoot!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snowfall" aria-hidden="true"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="app" id="top">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="MIL CHEATS Kahoot home">MIL <span>CHEATS</span><small> / Kahoot!</small></a>
+      <label class="language-wrap">
+        <span class="sr-only">Language</span>
+        <select id="languageSelect" aria-label="Language">
+          <option value="de">Deutsch</option>
+          <option value="en">English</option>
+        </select>
+      </label>
+    </header>
+
+    <section class="hero">
+      <h1>MIL CHEATS <span>- Kahoot!</span></h1>
+      <p>Füge deinen Quiz-Link ein und lade die Fragen.</p>
+
+      <div class="search-panel">
+        <div class="input-wrap">
+          <span class="input-icon" aria-hidden="true">⌕</span>
+          <input id="quizInput" type="text" placeholder="Kahoot-Link oder Quiz-ID einfügen..." autocomplete="off" spellcheck="false">
+        </div>
+        <button id="enterButton" class="enter-button" type="button">BESTÄTIGEN <span>↗</span></button>
+        <div id="searchResults" class="search-results" hidden></div>
+      </div>
+      <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+    </section>
+
+    <section class="settings-panel" aria-label="Quiz settings">
+      <div class="setting setting-style">
+        <label for="answerStyle" data-i18n="answerStyle">ANTWORT-DESIGN</label>
+        <select id="answerStyle">
+          <option value="grid" data-i18n="styleGrid">Karten</option>
+          <option value="list" data-i18n="styleList">Liste</option>
+          <option value="compact" data-i18n="styleCompact">Kompakt</option>
+          <option value="numbered" data-i18n="styleNumbered">Nummern</option>
+          <option value="minimal" data-i18n="styleMinimal">Minimal</option>
+        </select>
+      </div>
+      <div class="auto-correct"><span class="auto-dot"></span> RICHTIGE ANTWORTEN AUTOMATISCH MARKIERT</div>
+    </section>
+
+    <section class="questions-section">
+      <button id="questionsHeader" class="section-heading" type="button" aria-expanded="true">
+        <span class="section-title" data-i18n="allQuestions">ALLE FRAGEN</span>
+        <span class="question-counter"><span id="questionCount">0</span><span class="counter-label"> ITEMS</span></span>
+      </button>
+      <div id="questionList" class="question-list"></div>
+    </section>
+
+    <footer><span class="footer-mark">MIL</span> CHEATS <i></i> KAHOOT</footer>
+  </main>
+
+  <a class="panic-link" href="http://kahoot.it" aria-label="Panik – zu Kahoot wechseln" title="Panik">PANIK</a>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <button id="closeLightbox" type="button" aria-label="Close image preview">×</button>
+    <img id="lightboxImage" alt="Quiz image preview">
+  </div>
+  <script src="Kahoot.js"></script>
+</body>
+</html>
